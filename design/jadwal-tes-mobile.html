@@ -1,0 +1,356 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Tes Bahasa (Mobile) — Portal Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f0b7b3504b72864c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FDC425',
+        'on-accent': '#251A00',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#001D41',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#16325B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#251A00',
+        'light-tertiary': '#301700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5EEFF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFF',
+        'light-surface-container': '#EFF4FF',
+        'light-surface-container-high': '#E5EEFF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#D5DBE6',
+        'dark-primary': '#AEC7F9',
+        'dark-on-primary': '#143059',
+        'dark-primary-container': '#16325B',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FFCA45',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#E4AE00',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#F7BA84',
+        'dark-on-tertiary': '#4B2700',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-on-surface-variant': '#C4C6D0',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#38485D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-sm': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Navbar (Shell parity dengan BerandaMobile) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-page-margin-mobile h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="#beranda" class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-DEFAULT bg-light-primary flex items-center justify-center text-accent shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">translate</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">UPT Bahasa</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Univ. Nusantara</span>
+          </div>
+        </a>
+
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-menu-drawer" hidden aria-label="Menu Mobile" class="border-t border-light-outline-variant bg-light-surface px-page-margin-mobile py-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#beranda" class="px-gutter-sm py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Beranda</a>
+        <a href="#jadwal-tes" class="px-gutter-sm py-gutter-sm rounded-DEFAULT bg-light-surface-container font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Jadwal Tes</a>
+        <a href="#berita" class="px-gutter-sm py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Berita &amp; Pengumuman</a>
+        <a href="#program" class="px-gutter-sm py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Program</a>
+        <a href="#fasilitas" class="px-gutter-sm py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Fasilitas</a>
+        <a href="#login-admin" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[44px] rounded-DEFAULT border border-light-outline-variant text-light-primary font-label text-label-lg" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+          <span>Login Admin</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+      <!-- Page Header -->
+      <section class="bg-light-primary-container text-light-on-primary-container px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg-mobile text-light-on-primary" data-design-text-token="headline-lg-mobile">Jadwal Tes Bahasa</h1>
+        <p class="font-body text-body-md text-light-surface-container-highest" data-design-text-token="body-md">
+          Cek jadwal, tarif resmi, kuota kursi, dan batas pendaftaran setiap sesi ujian.
+        </p>
+      </section>
+
+      <!-- Filter & List -->
+      <section class="px-page-margin-mobile py-gutter-lg bg-light-surface-container-low flex-1 flex flex-col gap-gutter-md">
+        <!-- Filter Jenis Tes -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter jenis tes">
+            <button type="button" data-filter="all" class="filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Semua</button>
+            <button type="button" data-filter="TOEFL ITP" class="filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">TOEFL ITP®</button>
+            <button type="button" data-filter="IELTS" class="filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">IELTS</button>
+            <button type="button" data-filter="TOAFL" class="filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">TOAFL</button>
+            <button type="button" data-filter="UKBI" class="filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">UKBI</button>
+          </div>
+          <!-- Filter Status -->
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter status pendaftaran">
+            <span class="font-label text-label-md text-light-on-surface-variant mr-gutter-xs" data-design-text-token="label-md">Status:</span>
+            <button type="button" data-status-filter="all" class="status-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Semua</button>
+            <button type="button" data-status-filter="Dibuka" class="status-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">Dibuka</button>
+            <button type="button" data-status-filter="Ditutup" class="status-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md">Ditutup</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Card 1 -->
+          <article data-type="TOEFL ITP" data-status="Dibuka" class="schedule-card-m rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">TOEFL ITP®</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">TOEFL ITP® Institutional Sesi 014</h2>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-lg shrink-0" data-design-text-token="label-lg">Dibuka</span>
+            </header>
+            <dl class="flex flex-col gap-gutter-xs text-body-lg text-light-on-surface-variant">
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Tanggal &amp; Jam</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">14 Jan 2027 • 08.00 WIB</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Lokasi</dt><dd class="font-title text-title-lg text-light-on-surface text-right" data-design-text-token="title-lg">Lab Multimedia Lt. 3</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Kuota</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">12 / 40 kursi</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Batas Daftar</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">11 Jan 2027</dd></div>
+            </dl>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Tarif</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Rp 550.000</span>
+            </footer>
+          </article>
+
+          <!-- Card 2 -->
+          <article data-type="IELTS" data-status="Dibuka" class="schedule-card-m rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">IELTS</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">IELTS Academic (CBT) Sesi 008</h2>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-lg shrink-0" data-design-text-token="label-lg">Dibuka</span>
+            </header>
+            <dl class="flex flex-col gap-gutter-xs text-body-lg text-light-on-surface-variant">
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Tanggal &amp; Jam</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">21 Jan 2027 • 09.00 WIB</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Lokasi</dt><dd class="font-title text-title-lg text-light-on-surface text-right" data-design-text-token="title-lg">Ruang CBT Rektorat</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Kuota</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">6 / 24 kursi</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Batas Daftar</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">16 Jan 2027</dd></div>
+            </dl>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Tarif</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Rp 3.150.000</span>
+            </footer>
+          </article>
+
+          <!-- Card 3 -->
+          <article data-type="TOAFL" data-status="Ditutup" class="schedule-card-m rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">TOAFL</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface text-balance" data-design-text-token="headline-sm">TOAFL Kemahiran Arab Sesi 003</h2>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-lg shrink-0" data-design-text-token="label-lg">Ditutup</span>
+            </header>
+            <dl class="flex flex-col gap-gutter-xs text-body-lg text-light-on-surface-variant">
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Tanggal &amp; Jam</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">09 Jan 2027 • 08.30 WIB</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Lokasi</dt><dd class="font-title text-title-lg text-light-on-surface text-right" data-design-text-token="title-lg">Lab Bahasa Ruang 202</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Kuota</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">35 / 35 (Penuh)</dd></div>
+              <div class="flex flex-wrap items-baseline justify-between gap-gutter-xs"><dt class="text-light-on-surface-variant">Batas Daftar</dt><dd class="font-title text-title-lg text-light-on-surface tabular-nums text-right" data-design-text-token="title-lg">05 Jan 2027</dd></div>
+            </dl>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Tarif</span>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Rp 150.000</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Mobile (Shell parity dengan BerandaMobile) -->
+    <footer class="bg-light-primary text-light-on-primary px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-accent" aria-hidden="true">translate</span>
+        <span class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">UPT Bahasa Universitas Nusantara</span>
+      </div>
+      <p class="font-body text-body-md text-light-surface-container-highest" data-design-text-token="body-md">
+        Gedung Rektorat Sayap Timur Lt. 3 • Senin–Jumat 08.00–16.00 WIB
+      </p>
+      <a href="#login-admin" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+        <span>Portal Login Admin</span>
+      </a>
+      <span class="pt-gutter-sm border-t border-light-primary-container font-label text-label-sm text-light-surface-container-highest" data-design-text-token="label-sm">
+        © 2027 UPT Bahasa Universitas Nusantara
+      </span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-menu-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          const isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) { drawer.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+          else { drawer.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      const fBtns = document.querySelectorAll('.filter-btn-m');
+      const sBtns = document.querySelectorAll('.status-btn-m');
+      const cards = document.querySelectorAll('.schedule-card-m');
+      let activeType = 'all';
+      let activeStatus = 'all';
+
+      function applyFilters() {
+        cards.forEach(function (c) {
+          const matchType = activeType === 'all' || c.getAttribute('data-type') === activeType;
+          const matchStatus = activeStatus === 'all' || c.getAttribute('data-status') === activeStatus;
+          if (matchType && matchStatus) c.removeAttribute('hidden');
+          else c.setAttribute('hidden', '');
+        });
+      }
+
+      fBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          activeType = b.getAttribute('data-filter');
+          fBtns.forEach(function (x) {
+            x.className = 'filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md';
+          });
+          b.className = 'filter-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+          applyFilters();
+        });
+      });
+
+      sBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          activeStatus = b.getAttribute('data-status-filter');
+          sBtns.forEach(function (x) {
+            x.className = 'status-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface-variant font-label text-label-md';
+          });
+          b.className = 'status-btn-m px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+          applyFilters();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
