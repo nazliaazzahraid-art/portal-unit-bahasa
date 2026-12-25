@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\DateFormatter;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -25,11 +26,6 @@ class LanguageTest extends Model
     public const STATUS_CLOSED = 'Ditutup';
 
     public const STATUSES = [self::STATUS_OPEN, self::STATUS_CLOSED];
-
-    private const MONTHS = [
-        1 => 'Jan', 2 => 'Feb', 3 => 'Mar', 4 => 'Apr', 5 => 'Mei', 6 => 'Jun',
-        7 => 'Jul', 8 => 'Agu', 9 => 'Sep', 10 => 'Okt', 11 => 'Nov', 12 => 'Des',
-    ];
 
     protected $fillable = [
         'name',
@@ -62,14 +58,30 @@ class LanguageTest extends Model
         return Attribute::get(fn () => self::TYPE_LABELS[$this->type] ?? $this->type);
     }
 
+    protected function sessionCode(): Attribute
+    {
+        return Attribute::get(function () {
+            $abbreviations = ['TOEFL ITP' => 'ITP', 'IELTS' => 'IELTS', 'TOAFL' => 'TOAFL', 'UKBI' => 'UKBI'];
+            $prefix = $abbreviations[$this->type] ?? strtoupper($this->type);
+            preg_match('/Sesi\s+(\d+)/i', $this->name, $matches);
+
+            return 'SESI-'.$prefix.'-'.($matches[1] ?? $this->id);
+        });
+    }
+
+    protected function shortName(): Attribute
+    {
+        return Attribute::get(fn () => trim(preg_replace('/\s*Sesi\s+\d+/i', '', $this->name) ?? $this->name));
+    }
+
     protected function formattedTestDate(): Attribute
     {
-        return Attribute::get(fn () => $this->formatIndonesianDate($this->test_date));
+        return Attribute::get(fn () => DateFormatter::indonesianDate($this->test_date));
     }
 
     protected function formattedRegistrationDeadline(): Attribute
     {
-        return Attribute::get(fn () => $this->formatIndonesianDate($this->registration_deadline));
+        return Attribute::get(fn () => DateFormatter::indonesianDate($this->registration_deadline));
     }
 
     protected function startTimeLabel(): Attribute
@@ -122,14 +134,5 @@ class LanguageTest extends Model
     public function scopeOrdered(Builder $query): Builder
     {
         return $query->orderBy('test_date')->orderBy('start_time')->orderBy('id');
-    }
-
-    private function formatIndonesianDate(mixed $date): string
-    {
-        if (! $date) {
-            return '';
-        }
-
-        return str_pad((string) $date->day, 2, '0', STR_PAD_LEFT).' '.self::MONTHS[$date->month].' '.$date->year;
     }
 }

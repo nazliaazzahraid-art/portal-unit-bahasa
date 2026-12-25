@@ -14,6 +14,13 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        $this->call([LanguageTestSeeder::class]);
+        $this->call([
+            LanguageTestSeeder::class,
+            PostSeeder::class,
+            StudyProgramSeeder::class,
+            FacilitySeeder::class,
+            ProfileSeeder::class,
+            AdminUserSeeder::class,
+        ]);
     }
 }

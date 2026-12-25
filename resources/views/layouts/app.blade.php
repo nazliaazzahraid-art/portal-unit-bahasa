@@ -12,18 +12,18 @@
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
 @php
     $navItems = [
-        ['label' => 'Beranda', 'url' => '/', 'key' => 'beranda'],
-        ['label' => 'Jadwal Tes', 'url' => '/jadwal-tes', 'key' => 'jadwal-tes'],
-        ['label' => 'Berita & Pengumuman', 'url' => '/berita', 'key' => 'berita'],
-        ['label' => 'Program', 'url' => '/program', 'key' => 'program'],
-        ['label' => 'Fasilitas', 'url' => '/fasilitas', 'key' => 'fasilitas'],
+        ['label' => 'Beranda', 'footer_label' => 'Beranda', 'url' => route('home'), 'key' => 'beranda'],
+        ['label' => 'Jadwal Tes', 'footer_label' => 'Jadwal Tes Bahasa', 'url' => route('jadwal-tes'), 'key' => 'jadwal-tes'],
+        ['label' => 'Berita & Pengumuman', 'footer_label' => 'Berita & Pengumuman', 'url' => route('posts.index'), 'key' => 'berita'],
+        ['label' => 'Program', 'footer_label' => 'Program Bahasa', 'url' => route('program'), 'key' => 'program'],
+        ['label' => 'Fasilitas', 'footer_label' => 'Fasilitas Laboratorium', 'url' => route('fasilitas'), 'key' => 'fasilitas'],
     ];
     $activeNav = trim($__env->yieldContent('activeNav'));
 @endphp
 <div class="min-h-screen flex flex-col" x-data="{ menuOpen: false }" @keydown.escape.window="menuOpen = false" @resize.window="if (window.innerWidth >= 1024) menuOpen = false">
     <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
         <div class="max-w-7xl mx-auto px-page-margin-mobile md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-gutter-sm md:gap-gutter-lg">
-            <a href="/" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-ui">
+            <a href="{{ route('home') }}" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-ui">
                 <div class="w-9 h-9 md:w-10 md:h-10 rounded-ui bg-light-primary flex items-center justify-center text-accent shrink-0">
                     <span class="material-symbols-outlined text-title-lg md:text-headline-md" aria-hidden="true">translate</span>
                 </div>
@@ -47,7 +47,7 @@
             </nav>
 
             <div class="hidden lg:flex items-center gap-gutter-sm">
-                <a href="/login" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-ui border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-lg transition-colors duration-150 hover:bg-light-surface-container">
+                <a href="{{ route('login') }}" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-ui border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-lg transition-colors duration-150 hover:bg-light-surface-container">
                     <span class="material-symbols-outlined text-title-lg" aria-hidden="true">admin_panel_settings</span>
                     <span>Login Admin</span>
                 </a>
@@ -80,7 +80,7 @@
                    ])
                    @if ($activeNav === $item['key']) aria-current="page" @endif>{{ $item['label'] }}</a>
             @endforeach
-            <a href="/login" @click="menuOpen = false" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[44px] rounded-ui border border-light-outline-variant text-light-primary font-label text-label-lg">
+            <a href="{{ route('login') }}" @click="menuOpen = false" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[44px] rounded-ui border border-light-outline-variant text-light-primary font-label text-label-lg">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
                 <span>Login Admin</span>
             </a>
@@ -109,7 +109,7 @@
                     <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-surface-container-highest">
                         @foreach ($navItems as $item)
                             @if ($item['key'] !== 'beranda')
-                                <li><a href="{{ $item['url'] }}" class="hover:text-light-on-primary">{{ $item['label'] }}</a></li>
+                                <li><a href="{{ $item['url'] }}" class="hover:text-light-on-primary">{{ $item['footer_label'] }}</a></li>
                             @endif
                         @endforeach
                     </ul>
@@ -119,7 +119,7 @@
                     <h2 class="font-label text-label-md text-accent uppercase tracking-wider">Layanan &amp; Kontak</h2>
                     <p class="font-body text-body-md text-light-surface-container-highest">Senin – Jumat: 08.00 – 16.00 WIB</p>
                     <p class="font-body text-body-md text-light-surface-container-highest">uptbahasa@nusantara.ac.id • (021) 555-0194</p>
-                    <a href="/login" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent hover:underline mt-gutter-xs">
+                    <a href="{{ route('login') }}" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent hover:underline mt-gutter-xs">
                         <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
                         <span>Portal Login Admin</span>
                     </a>
@@ -140,7 +140,7 @@
             <p class="font-body text-body-md text-light-surface-container-highest">
                 Gedung Rektorat Sayap Timur Lt. 3 • Senin–Jumat 08.00–16.00 WIB
             </p>
-            <a href="/login" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent">
+            <a href="{{ route('login') }}" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
                 <span>Portal Login Admin</span>
             </a>
