@@ -61,9 +61,7 @@
                     @if ($featured->image)
                         <img src="{{ asset('storage/'.$featured->image) }}" alt="{{ $featured->title }}" class="w-full h-48 md:h-72 object-cover bg-light-surface-container">
                     @else
-                        <div class="w-full h-36 md:h-64 bg-light-primary-container flex items-center justify-center">
-                            <span class="material-symbols-outlined text-accent text-[56px]" aria-hidden="true">article</span>
-                        </div>
+                        <img src="{{ asset('images/berita.jpg') }}" alt="{{ $featured->title }}" class="w-full h-36 md:h-64 object-cover">
                     @endif
                     <div class="p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-sm md:gap-gutter-md">
                         <div class="flex flex-wrap items-center gap-gutter-sm">

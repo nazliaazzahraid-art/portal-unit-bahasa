@@ -18,9 +18,7 @@
                     @if ($facility->image)
                         <img src="{{ asset('storage/'.$facility->image) }}" alt="{{ $facility->name }}" class="w-full h-44 md:h-52 object-cover bg-light-surface-container">
                     @else
-                        <div class="w-full h-36 md:h-44 bg-light-primary-container flex items-center justify-center">
-                            <span class="material-symbols-outlined text-accent text-[56px]" aria-hidden="true">{{ $facility->icon ?: 'computer' }}</span>
-                        </div>
+                        <img src="{{ asset('images/'.['fasilitas', 'berita', 'hero'][$loop->index % 3].'.jpg') }}" alt="{{ $facility->name }}" class="w-full h-36 md:h-44 object-cover">
                     @endif
                     <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-xs md:gap-gutter-sm">
                         <div class="flex items-center gap-gutter-sm">

@@ -26,9 +26,7 @@
                 @if ($post->image)
                     <img src="{{ asset('storage/'.$post->image) }}" alt="{{ $post->title }}" class="w-full h-56 md:h-80 object-cover bg-light-surface-container">
                 @else
-                    <div class="w-full h-40 md:h-64 bg-light-primary-container flex items-center justify-center">
-                        <span class="material-symbols-outlined text-accent text-[64px]" aria-hidden="true">article</span>
-                    </div>
+                    <img src="{{ asset('images/berita.jpg') }}" alt="{{ $post->title }}" class="w-full h-40 md:h-64 object-cover">
                 @endif
                 <div class="p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-md">
                     <h2 class="font-headline text-headline-sm md:text-headline-md text-light-primary text-balance">{{ $post->title }}</h2>
