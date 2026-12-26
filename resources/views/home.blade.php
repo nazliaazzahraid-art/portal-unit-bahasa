@@ -228,8 +228,8 @@
         </div>
 
         <div id="fasilitas" class="flex flex-col md:grid md:grid-cols-12 md:gap-gutter-xl md:items-center gap-gutter-md">
-            <div class="md:col-span-6 rounded-md md:rounded-lg overflow-hidden border border-light-outline-variant bg-light-primary aspect-[16/10] flex items-center justify-center">
-                <span class="material-symbols-outlined text-accent text-[72px]" aria-hidden="true">computer</span>
+            <div class="md:col-span-6 rounded-md md:rounded-lg overflow-hidden border border-light-outline-variant bg-light-primary aspect-[16/10]">
+                <img src="{{ asset('images/fasilitas.jpg') }}" alt="Laboratorium UPT Bahasa" class="w-full h-full object-cover">
             </div>
             <div class="md:col-span-6 flex flex-col gap-gutter-md md:gap-gutter-lg">
                 <div class="flex flex-col gap-gutter-xs">
