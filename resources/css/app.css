@@ -125,3 +125,5 @@
 [x-cloak] {
     display: none !important;
 }
+
+@media (max-width: 767px) { .material-symbols-outlined.hidden { display: none !important; } }
