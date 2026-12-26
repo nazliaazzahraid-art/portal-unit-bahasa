@@ -27,10 +27,8 @@
         </div>
 
         <div class="md:col-span-5">
-            <div class="rounded-md md:rounded-lg overflow-hidden border border-light-outline bg-light-primary aspect-[4/3] md:aspect-[4/5] flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg text-center">
-                <span class="material-symbols-outlined text-accent text-[64px]" aria-hidden="true">translate</span>
-                <p class="font-headline text-title-lg text-light-on-primary">UPT Bahasa Universitas Nusantara</p>
-                <p class="font-label text-label-md text-light-surface-container-highest">Sertifikasi • Pelatihan • Penerjemahan</p>
+            <div class="rounded-md md:rounded-lg overflow-hidden border border-light-outline aspect-[4/3]">
+                <img src="{{ asset('images/hero.jpg') }}" alt="Ruang belajar UPT Bahasa" class="w-full h-full object-cover">
             </div>
         </div>
     </section>
@@ -38,9 +36,7 @@
     <section class="px-page-margin-mobile md:px-page-margin py-section-sm md:py-section bg-light-surface flex flex-col md:grid md:grid-cols-12 md:gap-gutter-xl md:items-start gap-gutter-md md:gap-0">
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md md:col-span-5">
             <div class="flex items-center gap-gutter-md">
-                <div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary shrink-0">
-                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
-                </div>
+                <img src="{{ asset('images/kepala-unit.jpg') }}" alt="Foto Kepala UPT Bahasa" class="w-14 h-14 md:w-16 md:h-16 rounded-ui object-cover shrink-0">
                 <div class="flex flex-col gap-gutter-xs">
                     <span class="font-label text-label-md text-light-secondary">Sambutan Kepala Unit</span>
                     <h2 class="font-headline text-title-lg md:text-headline-sm text-light-primary">{{ $profiles['sambutan_nama'] ?? '' }}</h2>
@@ -155,8 +151,8 @@
             @if ($berita->isNotEmpty())
                 @php($featuredPost = $berita->first())
                 <a href="{{ route('posts.show', $featuredPost->slug) }}" class="group flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden transition-colors duration-150 hover:border-light-primary">
-                    <div class="h-36 md:h-52 bg-light-primary-container flex items-center justify-center">
-                        <span class="material-symbols-outlined text-accent text-[48px]" aria-hidden="true">article</span>
+                    <div class="h-36 md:h-52 bg-light-primary-container">
+                        <img src="{{ asset('images/berita.jpg') }}" alt="Kegiatan akademik UPT Bahasa" class="w-full h-full object-cover">
                     </div>
                     <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-xs md:gap-gutter-sm">
                         <span class="font-label text-label-md text-light-secondary">{{ $featuredPost->formatted_published_date }} • {{ $featuredPost->type_label }}</span>
