@@ -47,13 +47,13 @@
 
         <div class="flex flex-col gap-gutter-xs">
             <label for="start_time" class="font-label text-label-md text-light-on-surface">Jam Mulai (WIB)</label>
-            <input id="start_time" name="start_time" type="time" value="{{ old('start_time', $test->start_time) }}" required class="rounded-ui border border-light-outline-variant bg-light-surface px-gutter-sm py-gutter-xs min-h-[40px] font-body text-body-md">
+            <input id="start_time" name="start_time" type="time" value="{{ old('start_time', str_replace('.', ':', (string) $test->start_time)) }}" required class="rounded-ui border border-light-outline-variant bg-light-surface px-gutter-sm py-gutter-xs min-h-[40px] font-body text-body-md">
             @error('start_time')<span class="font-label text-label-sm text-light-error">{{ $message }}</span>@enderror
         </div>
 
         <div class="flex flex-col gap-gutter-xs">
             <label for="end_time" class="font-label text-label-md text-light-on-surface">Jam Selesai (WIB)</label>
-            <input id="end_time" name="end_time" type="time" value="{{ old('end_time', $test->end_time) }}" class="rounded-ui border border-light-outline-variant bg-light-surface px-gutter-sm py-gutter-xs min-h-[40px] font-body text-body-md">
+            <input id="end_time" name="end_time" type="time" value="{{ old('end_time', str_replace('.', ':', (string) $test->end_time)) }}" class="rounded-ui border border-light-outline-variant bg-light-surface px-gutter-sm py-gutter-xs min-h-[40px] font-body text-body-md">
             @error('end_time')<span class="font-label text-label-sm text-light-error">{{ $message }}</span>@enderror
         </div>
 
